@@ -1,0 +1,91 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+  margin:0;
+  padding:0;
+}
+
+.container{
+  width:600px;
+  margin:50px auto;
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  box-shadow:0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.title{
+  text-align:center;
+  margin-bottom:20px;
+  color:#333;
+}
+
+.fund-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:15px;
+}
+
+.fund-row label{
+  font-weight:500;
+}
+
+.fund-row input{
+  width:150px;
+  padding:8px;
+  border:1px solid #ccc;
+  border-radius:5px;
+}
+
+.submit-btn{
+  width:100%;
+  padding:10px;
+  margin-top:20px;
+  border:none;
+  background:#2563eb;
+  color:white;
+  font-size:16px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.submit-btn:hover{
+  background:#1e4ed8;
+}
+
+.result-section{
+  margin-top:30px;
+}
+
+.result-table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:10px;
+}
+
+.result-table th,
+.result-table td{
+  border:1px solid #ddd;
+  padding:10px;
+  text-align:center;
+}
+
+.result-table th{
+  background:#2563eb;
+  color:white;
+}
+
+.buy{
+  color:green;
+  font-weight:bold;
+}
+
+.sell{
+  color:red;
+  font-weight:bold;
+}
+
+.hold{
+  color:gray;
+}
